@@ -1,0 +1,15 @@
+# Bridge Server
+fastapi>=0.115
+uvicorn[standard]>=0.34
+python-multipart>=0.0.18
+httpx>=0.28
+
+# STT — MLX-native Whisper (Apple Silicon)
+mlx-whisper>=0.4
+
+# TTS — MLX-native Qwen3-TTS (Apple Silicon)
+mlx-audio>=0.2
+
+# Audio I/O
+soundfile>=0.13
+numpy>=2.0
