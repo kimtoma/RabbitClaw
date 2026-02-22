@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <solid android:color="@color/rabbit_orange" />
+    <stroke android:width="3dp" android:color="@color/md_theme_onSurface" />
+    <size android:width="@dimen/capture_btn_size" android:height="@dimen/capture_btn_size" />
+</shape>

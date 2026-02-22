@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- M3 Dark Theme — Rabbit Orange seed -->
+    <!-- Primary -->
+    <color name="md_theme_primary">#FFFFB599</color>
+    <color name="md_theme_onPrimary">#FF5C1900</color>
+    <color name="md_theme_primaryContainer">#FF7F2E00</color>
+    <color name="md_theme_onPrimaryContainer">#FFFFDBC9</color>
+    <!-- Secondary -->
+    <color name="md_theme_secondary">#FFE6BEAC</color>
+    <color name="md_theme_onSecondary">#FF432A1E</color>
+    <color name="md_theme_secondaryContainer">#FF5C4033</color>
+    <color name="md_theme_onSecondaryContainer">#FFFFDBC9</color>
+    <!-- Tertiary -->
+    <color name="md_theme_tertiary">#FFD1C98D</color>
+    <color name="md_theme_onTertiary">#FF363106</color>
+    <color name="md_theme_tertiaryContainer">#FF4D481A</color>
+    <color name="md_theme_onTertiaryContainer">#FFEDE5A7</color>
+    <!-- Error -->
+    <color name="md_theme_error">#FFFFB4AB</color>
+    <color name="md_theme_onError">#FF690005</color>
+    <color name="md_theme_errorContainer">#FF93000A</color>
+    <color name="md_theme_onErrorContainer">#FFFFDAD6</color>
+    <!-- Surface -->
+    <color name="md_theme_surface">#FF1A1110</color>
+    <color name="md_theme_onSurface">#FFF1DFDA</color>
+    <color name="md_theme_surfaceVariant">#FF53433D</color>
+    <color name="md_theme_onSurfaceVariant">#FFD8C2BA</color>
+    <color name="md_theme_surfaceContainer">#FF271D1A</color>
+    <color name="md_theme_surfaceContainerHigh">#FF322724</color>
+    <color name="md_theme_surfaceContainerHighest">#FF3D312E</color>
+    <color name="md_theme_surfaceContainerLow">#FF201716</color>
+    <color name="md_theme_surfaceContainerLowest">#FF140C0A</color>
+    <!-- Outline -->
+    <color name="md_theme_outline">#FF9F8D86</color>
+    <color name="md_theme_outlineVariant">#FF53433D</color>
+    <!-- Inverse -->
+    <color name="md_theme_inverseSurface">#FFF1DFDA</color>
+    <color name="md_theme_inverseOnSurface">#FF392E2B</color>
+    <color name="md_theme_inversePrimary">#FFA24208</color>
+
+    <!-- App-specific semantic colors -->
+    <color name="rabbit_orange">#FFFF6600</color>
+    <color name="rabbit_orange_light">#FFFFB599</color>
+    <color name="bubble_user">#FF7F2E00</color>
+    <color name="bubble_assistant">#FF322724</color>
+    <color name="recording_red">#FFFF5252</color>
+    <color name="connected_green">#FF66BB6A</color>
+    <color name="disconnected_grey">#FF757575</color>
+</resources>

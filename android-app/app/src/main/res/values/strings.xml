@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RabbitClaw</string>
+    <string name="status_connected">연결됨</string>
+    <string name="status_disconnected">연결 끊김</string>
+    <string name="status_connecting">연결 중…</string>
+    <string name="hint_ptt">PTT를 길게 눌러 말하세요</string>
+    <string name="hint_recording">녹음 중…</string>
+    <string name="hint_processing">처리 중…</string>
+    <string name="hint_playing">재생 중…</string>
+    <string name="hint_vision">촬영 중…</string>
+    <string name="btn_ptt">음성</string>
+    <string name="btn_camera">카메라</string>
+    <string name="btn_settings">설정</string>
+    <string name="btn_capture">촬영</string>
+    <string name="btn_close">닫기</string>
+    <string name="settings_title">설정</string>
+    <string name="settings_server_url">서버 주소</string>
+    <string name="settings_auth_token">인증 토큰</string>
+    <string name="settings_language">언어</string>
+    <string name="settings_ptt_key">PTT 키코드</string>
+    <string name="settings_calibrate">PTT 키 설정</string>
+    <string name="settings_press_key">아무 키나 누르세요…</string>
+    <string name="settings_save">저장</string>
+    <string name="settings_cancel">취소</string>
+    <string name="permission_audio_rationale">음성 입력을 위해 마이크 권한이 필요합니다.</string>
+    <string name="permission_camera_rationale">비전 모드를 위해 카메라 권한이 필요합니다.</string>
+    <string name="hint_message">메시지를 입력하세요…</string>
+    <string name="btn_send">전송</string>
+    <string name="btn_stop">녹음 중지</string>
+</resources>

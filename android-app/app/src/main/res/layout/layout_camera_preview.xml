@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorSurface">
+
+    <androidx.camera.view.PreviewView
+        android:id="@+id/previewView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:padding="@dimen/spacing_lg"
+        android:background="#99000000">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCloseCamera"
+            style="@style/Widget.Material3.Button.IconButton.Filled.Tonal"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginEnd="@dimen/spacing_xl"
+            android:contentDescription="@string/btn_close"
+            app:icon="@drawable/ic_close"
+            app:iconSize="@dimen/icon_size" />
+
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/btnCapture"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:contentDescription="@string/btn_capture"
+            android:src="@drawable/ic_capture"
+            app:backgroundTint="@color/rabbit_orange"
+            app:tint="@color/md_theme_onPrimary"
+            app:fabSize="normal"
+            app:elevation="6dp" />
+    </LinearLayout>
+</FrameLayout>

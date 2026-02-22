@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- M3 spacing -->
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">12dp</dimen>
+    <dimen name="spacing_lg">16dp</dimen>
+    <dimen name="spacing_xl">24dp</dimen>
+    <!-- Top bar -->
+    <dimen name="top_bar_height">56dp</dimen>
+    <!-- Input bar -->
+    <dimen name="input_bar_height">56dp</dimen>
+    <!-- Bubbles -->
+    <dimen name="bubble_padding_h">14dp</dimen>
+    <dimen name="bubble_padding_v">10dp</dimen>
+    <dimen name="bubble_margin">8dp</dimen>
+    <dimen name="bubble_max_width">280dp</dimen>
+    <dimen name="bubble_radius">16dp</dimen>
+    <!-- Text -->
+    <dimen name="text_size_title">18sp</dimen>
+    <dimen name="text_size_body">14sp</dimen>
+    <dimen name="text_size_label">12sp</dimen>
+    <dimen name="text_size_small">11sp</dimen>
+    <!-- Icons -->
+    <dimen name="icon_size">24dp</dimen>
+    <dimen name="nav_icon_size">24dp</dimen>
+    <!-- Camera -->
+    <dimen name="capture_btn_size">64dp</dimen>
+    <!-- Inline images -->
+    <dimen name="inline_image_max_width">240dp</dimen>
+</resources>
